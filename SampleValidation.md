@@ -12,9 +12,7 @@ http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 Samtools <br>
 http://samtools.sourceforge.net/ <br>
 <br>
-Seqtk <br>
-https://github.com/lh3/seqtk <br>
-<br>
+
 ## Usage
 From command line,
 
@@ -61,23 +59,20 @@ The content of the parameter file is as follows.
 #Parameter10:	samtools
 /data1/home/xiaohan/miniconda3/bin/samtools
 
-#Parameter11:   seqtk
-/data1/home/xiaohan/miniconda3/bin/seqtk
-
-#Parameter12:	thread
+#Parameter11:	thread
 12
 
-#Parameter13:	chrNumber
+#Parameter12:	chrNumber
 42
 
 ########SampleValidation parameter -- 
-#Parameter14:   rate
+#Parameter13:   rate
 0.4
 
-#Parameter15:   Qcdir
+#Parameter14:   Qcdir
 /data2/xiaohan/fastqc/1_0
 
-#Parameter16:   QCmethod
+#Parameter15:   QCmethod
 median
 ```
 

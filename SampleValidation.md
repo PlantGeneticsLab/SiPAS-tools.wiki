@@ -19,9 +19,10 @@ https://github.com/lh3/seqtk
 From command line,
 
 * java -Xmx100g -jar SiPAS-tools.jar -a SampleValidation -f ./SampleValidationparameter.txt > log.txt &
-***
+
 
 The content of the parameter file is as follows.
+```
 @Author: Xiaohan
 @Email: xhanyang@genetics.ac.cn
 
@@ -80,6 +81,7 @@ The content of the parameter file is as follows.
 median
 
 The file is available here. 
+```
 
 ## Author
 Xiaohan Yang

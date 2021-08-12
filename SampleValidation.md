@@ -79,18 +79,19 @@ The content of the parameter file is as follows.
 
 #Parameter16:   QCmethod
 median
-
-The file is available here. 
 ```
 
+The file is available here. 
+
+
 ## Author
-Xiaohan Yang
-https://github.com/Yangxiaohan0120
-Song Xu
-https://github.com/XscapeCn
-Jun Xu
-https://github.com/Junjun-Xu
-Fei Lu
-flu@genetics.ac.cn; dr.lufei@gmail.com
-https://github.com/Fei-Lu
+Xiaohan Yang <br>
+https://github.com/Yangxiaohan0120 <br>
+Song Xu <br>
+https://github.com/XscapeCn <br>
+Jun Xu <br>
+https://github.com/Junjun-Xu <br>
+Fei Lu <br>
+flu@genetics.ac.cn; dr.lufei@gmail.com <br>
+https://github.com/Fei-Lu <br>
 

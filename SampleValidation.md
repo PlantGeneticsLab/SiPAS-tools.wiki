@@ -6,19 +6,19 @@ SampleValidation app aims to identify RNA samples name. It uses IBS distance to 
 
 ## Prerequisites
 
-Java 8
-http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html
-
-Samtools
-http://samtools.sourceforge.net/
-
-Seqtk
-https://github.com/lh3/seqtk
-
+Java 8 <br>
+http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
+<br>
+Samtools <br>
+http://samtools.sourceforge.net/ <br>
+<br>
+Seqtk <br>
+https://github.com/lh3/seqtk <br>
+<br>
 ## Usage
 From command line,
 
-* java -Xmx100g -jar SiPAS-tools.jar -a SampleValidation -f ./SampleValidationparameter.txt > log.txt &
+* java -Xmx100g -jar SiPAS-tools.jar -a SampleValidation -f ./SampleValidation_parameter.txt > log.txt &
 
 
 The content of the parameter file is as follows.
@@ -81,16 +81,19 @@ The content of the parameter file is as follows.
 median
 ```
 
-The file is available here. 
+The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tree/main/src/parameter/SampleValidation_parameter.txt). 
 
 
 ## Author
 Xiaohan Yang <br>
 https://github.com/Yangxiaohan0120 <br>
+<br>
 Song Xu <br>
 https://github.com/XscapeCn <br>
+<br>
 Jun Xu <br>
 https://github.com/Junjun-Xu <br>
+<br>
 Fei Lu <br>
 flu@genetics.ac.cn; dr.lufei@gmail.com <br>
 https://github.com/Fei-Lu <br>

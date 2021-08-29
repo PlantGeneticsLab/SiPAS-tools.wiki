@@ -1,3 +1,18 @@
 ## Overview
 Distinguishing the samples through barcodes at the front of the sequences.
+
 ## Prerequisites
+Java 8 <br>
+http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
+
+## Usage
+From command line,
+* java -Xmx100g -jar SiPAS-tools.jar -a Paring -i ./inoutFileDirS/ -s ./SampleInformation.txt -l 1 > log.txt &
+
+##Author
+Jun Xu <br>
+https://github.com/Junjun-Xu <br>
+<br>
+Fei Lu <br>
+flu@genetics.ac.cn; dr.lufei@gmail.com <br>
+https://github.com/Fei-Lu <br>

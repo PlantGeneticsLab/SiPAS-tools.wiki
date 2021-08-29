@@ -1,3 +1,20 @@
 ## Overview
 
-Simplified Poly(A) Anchored Sequencing (SiPAS) is a custom 3'RNA-seq method to boost population-level transcriptomic studies in plants. SiPAS simplifies current 3'RNA-seq approaches which are successful in quantifying gene expression in cultivated mammal cells. Also, it uses anchored oligo(dT) primers to obtain longer reads for accurate sequence alignment and gene expression quantification.
+## Prerequisites
+Java 8 <br>
+http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
+HTSeq <br>
+https://htseq.readthedocs.io/en/release_0.11.1/count.html<br>
+
+
+## Usage
+From command line,
+* java -Xmx100g -jar SiPAS-tools.jar -a Counting -i ./inputFileDirS/ -anno *.gtf -t 5 > log.txt &
+
+## Author
+Jun Xu <br>
+https://github.com/Junjun-Xu <br>
+<br>
+Fei Lu <br>
+flu@genetics.ac.cn; dr.lufei@gmail.com <br>
+https://github.com/Fei-Lu <br>

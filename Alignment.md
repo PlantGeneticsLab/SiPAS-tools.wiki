@@ -10,65 +10,37 @@ http://samtools.sourceforge.net/ <br>
 ## Usage
 From command line,
 
-* java -Xmx100g -jar SiPAS-tools.jar -a Alignment -f ./parameter.txt > log.txt &
+* java -Xmx100g -jar SiPAS-tools.jar -a Alignment -f ./Alignment_parameter.txt > log.txt &
+
 The content of the parameter file is as follows.
 ```
+@App:	Alignment
 @Author: Jun Xu
 @Email: junxu1048@genetics.ac.cn
-
-#This hapscanner pipeline is used to test the IBS matrix and give the final possible samples
-
-#####File parameter -- genotypeDir,bamDir,outputDir,plate
-#Parameter1:	GenotypeDir
-/data1/home/junxu/genotypeMaf005
-
-#Parameter2:	BamDir
-/data2/junxu/SiPAS-tools/1_0
-
-#Parameter3:	plate
-1_0
-
-#Parameter4:	OutputDir
-/data2/xiaohan/hapscanner/outputNew
-
-#######Hapscanner parameter -- parameterDir,taxaRefBAMDir,posDir,posAlleleDir,referenceDir
-#Parameter5:	parameterDir
-/data2/xiaohan/hapscanner/parameter
-
-#Parameter6:	taxaRefBAMDir
-/data2/xiaohan/hapscanner/taxaRefBAM
-
-#Parameter7:	posDir
-/data2/xiaohan/hapscanner/poseQTL
-
-#Parameter8:	posAlleleDir
-/data2/xiaohan/hapscanner/posAlleleeQTL
-
-#Parameter9:	referenceDir
-/data2/xiaohan/hapscanner/ref
-
-######utils
-#Parameter10:	samtools
-/data1/home/xiaohan/miniconda3/bin/samtools
-
-#Parameter11:	thread
-12
-
-#Parameter12:	chrNumber
-42
-
-########SampleValidation parameter -- 
-#Parameter13:   rate
-0.4
-
-#Parameter14:   Qcdir
-/data2/xiaohan/fastqc/1_0
-
-#Parameter15:   QCmethod
-median
+#The directory of input.
+/data2/junxu/SiPAS-tools/30_1/
+#Mode of alignment. PE or SE. The default is PE mode
+PE
+#Number of loci of multiple alignment. If the value is 10, it means that a read mapping to more than 10 position will be discarded. The default is 2
+10
+#The rate of mismatch. If this value is greater than set value, this read will be discard. The defult is 0.1
+0.1
+#The minimun number of match
+80
+#The minimun reads number of each library. The default value is 1M reads.
+0
+#The threads used for run this pipeline. The default value is 32.
+32
+#Index position of STAT. If it is empty, it will generate starLib filr in the output directory.
+/data2/junxu/starLib1.1
+#The gene annotation file (GTF format)
+/data1/home/junxu/*.gtf
+#The gene reference file (fa format)
+/data1/home/junxu/*.fa
+#The path of STAR alignment software
+/data1/home/junxu/software/STAR-2.6.1c/bin/Linux_x86_64/STAR
 ```
-
-The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tree/main/src/parameter/SampleValidation_parameter.txt). 
+The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tree/main/src/parameter/Alignment_parameter.txt). 
 
 
 ## Author

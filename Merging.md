@@ -30,7 +30,7 @@ The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tre
 ## Author
 Jun Xu <br>
 https://github.com/Junjun-Xu <br>
-<be>
+<br>
 Song Xu <br>
 https://github.com/XscapeCn <br>
 <br>

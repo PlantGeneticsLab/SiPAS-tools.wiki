@@ -30,6 +30,12 @@ The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tre
 ## Author
 Jun Xu <br>
 https://github.com/Junjun-Xu <br>
+<be>
+Song Xu <br>
+https://github.com/XscapeCn <br>
+<br>
+Xiaohan Yang <br>
+https://github.com/Yangxiaohan0120 <br>
 <br>
 Fei Lu <br>
 flu@genetics.ac.cn; dr.lufei@gmail.com <br>

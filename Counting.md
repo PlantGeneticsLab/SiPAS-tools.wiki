@@ -1,5 +1,5 @@
 ## Overview
-
+Gene quantification of each samples.
 ## Prerequisites
 Java 8 <br>
 http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>

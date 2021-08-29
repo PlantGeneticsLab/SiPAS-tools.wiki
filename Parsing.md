@@ -9,7 +9,7 @@ http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 From command line,
 * java -Xmx100g -jar SiPAS-tools.jar -a Paring -i ./inoutFileDirS/ -s ./SampleInformation.txt -l 1 > log.txt &
 
-##Author
+## Author
 Jun Xu <br>
 https://github.com/Junjun-Xu <br>
 <br>

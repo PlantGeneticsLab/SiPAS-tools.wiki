@@ -7,7 +7,7 @@ http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 
 ## Usage
 From command line,
-* java -Xmx100g -jar SiPAS-tools.jar -a Paring -i ./inputFileDirS/ -s ./SampleInformation.txt -l 1 > log.txt &
+* java -Xmx100g -jar SiPAS-tools.jar -a Paring -i ./inputFileDirS/ -o ./ -s ./SampleInformation.txt -l 1_0 > log.txt &
 
 ## Author
 Jun Xu <br>

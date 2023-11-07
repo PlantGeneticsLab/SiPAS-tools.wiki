@@ -6,9 +6,9 @@ http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 
 ## Usage
 From the command line,
-* java -Xmx100g -jar SiPAS-tools.jar -a Merging -i /data/home/ -t 5 > log.txt &
+* java -Xmx100g -jar SiPAS-tools.jar -a Merging -i /data/home/ -o /data/home > log.txt &
 
--i is the input directory, which will automatically find files with "*_Count.txt" in the directory. -t is the number of threads
+-i is the input directory, which will automatically find files with "*_Count.txt" in the directory. -o is the output directory, the result will be generated in the countResult folder of this path.
 
 ## Author
 Jun Xu <br>

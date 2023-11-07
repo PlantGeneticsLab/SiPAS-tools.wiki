@@ -10,8 +10,11 @@ From command line,
 * java -Xmx100g -jar SiPAS-tools.jar -a Paring -i ./inputFileDirS/*_R1.fq.gz -o ./ -s ./SampleInformation.txt -l 1_0 > log.txt &
 
 -i Input file path, this fastq contains the barcode. 
+
 -o Output file path.
+
 -s Parameter file.
+
 -l The name of the library.
 
 The content of the parameter file is as follows.

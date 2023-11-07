@@ -10,6 +10,7 @@ https://htseq.readthedocs.io/en/release_0.11.1/count.html<br>
 ## Usage
 From the command line,
 * java -Xmx100g -jar SiPAS-tools.jar -a Counting -i ./inputFileDirS/ -anno *.gtf -t 5 > log.txt &
+
 -i is the input directory, which will search for the contents of the sams folder under the folder. -o is the output directory, the result will be generated in the geneCount folder of this path.
 
 ## Author

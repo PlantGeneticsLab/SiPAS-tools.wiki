@@ -11,7 +11,9 @@ https://htseq.readthedocs.io/en/release_0.11.1/count.html<br>
 From the command line,
 * java -Xmx100g -jar SiPAS-tools.jar -a Counting -i ./inputFileDirS/ -anno *.gtf -t 5 > log.txt &
 
--i is the input directory, which will search for the contents of the sams folder under the folder. -t is the number of threads.
+-i Input file path, which will search for the contents of the sams folder under the folder. 
+
+-t The number of threads.
 
 ## Author
 Jun Xu <br>

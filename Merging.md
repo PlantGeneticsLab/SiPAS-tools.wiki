@@ -8,9 +8,7 @@ http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 From the command line,
 * java -Xmx100g -jar SiPAS-tools.jar -a Merging -i /data/home/ -t 5 > log.txt &
 
--t is the number of threads
-
-The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tree/main/src/parameter/Merging_parameter.txt). 
+-i is the input directory, which will automatically find files with "*_Count.txt" in the directory. -t is the number of threads
 
 ## Author
 Jun Xu <br>

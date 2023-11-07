@@ -5,26 +5,11 @@ Java 8 <br>
 http://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html<br>
 
 ## Usage
-From command line,
-* java -Xmx100g -jar SiPAS-tools.jar -a Merging -f ./Merging_parameter.txt > log.txt &
+From the command line,
+* java -Xmx100g -jar SiPAS-tools.jar -a Merging -i /data/home/ -t 5 > log.txt &
 
-The content of the parameter file is as follows.
-```
-@App:	Alignment
-@Author: Jun Xu
-@Email: junxu1048@genetics.ac.cn
-#Plate
-./1
-./2
-./3
-./4
-#Exclute Samples
-./E245
-./E089
-./E111
-#OutputDirS
-./countTable/
-```
+-t is the number of threads
+
 The file is available [here](https://github.com/PlantGeneticsLab/SiPAS-tools/tree/main/src/parameter/Merging_parameter.txt). 
 
 ## Author
